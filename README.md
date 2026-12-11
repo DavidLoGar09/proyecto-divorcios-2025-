@@ -87,7 +87,7 @@ proyecto-divorcios-2025/
 ├── .gitignore
 ├── lista_de_verificacion.md
 ├── datos/
-│   └── conjunto_de_datos_ed2025.csv
+│   └── conjunto_de_datos_ed2025.zip
 ├── codigo/
 │   ├── 01_limpieza.py
 │   ├── 02_estimacion_mco.py
