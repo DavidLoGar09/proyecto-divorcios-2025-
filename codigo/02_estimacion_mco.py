@@ -3,7 +3,7 @@
 Estimación MCO progresiva, diagnósticos de heterocedasticidad,
 verificación independiente (statsmodels vs numpy) y pruebas de robustez.
 
-
+Compatible con: Google Colab, Jupyter, VS Code y terminal.
 """
 
 from pathlib import Path
@@ -160,9 +160,9 @@ def main():
         ].to_string(index=False)
     )
 
-print(resultados["M1_simple"]["cluster"].summary()),
-print(resultados["M2_controles"]["cluster"].summary()),
-print(resultados["M3_ef_estatales"]["cluster"].summary())
+    print(resultados["M1_simple"]["cluster"].summary())
+    print(resultados["M2_controles"]["cluster"].summary())
+    print(resultados["M3_ef_estatales"]["cluster"].summary())
 
 if __name__ == "__main__":
     main()
