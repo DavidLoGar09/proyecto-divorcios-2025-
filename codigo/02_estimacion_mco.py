@@ -3,7 +3,7 @@
 Estimación MCO progresiva, diagnósticos de heterocedasticidad,
 verificación independiente (statsmodels vs numpy) y pruebas de robustez.
 
-Compatible con: Google Colab, Jupyter, VS Code y terminal.
+
 """
 
 from pathlib import Path
