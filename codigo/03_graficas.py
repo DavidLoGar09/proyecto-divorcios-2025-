@@ -1,4 +1,4 @@
-""
+"""
 03_graficas.py
 Genera las figuras principales del proyecto a partir de la base limpia
 y la tabla de resultados MCO:
