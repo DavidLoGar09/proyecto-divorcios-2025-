@@ -75,7 +75,7 @@ Se combinaron **dos verificaciones independientes** sobre la especificación pri
 ## Cómo reproducir
 
 ```bash
-git clone [https://github.com/](https://github.com/)[DavidLoGar09]/proyecto-divorcios-2025-.git
+git clone [https://github.com/DavidLoGar09/proyecto-divorcios-2025-.git](https://github.com/DavidLoGar09/proyecto-divorcios-2025-.git)
 cd proyecto-divorcios-2025-
 pip install -r requirements.txt
 ```
