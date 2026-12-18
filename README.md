@@ -71,11 +71,14 @@ Las figuras generadas por el código se encuentran en `resultados/fig1_coeficien
 
 ## 5. Verificación independiente
 
-Para verificar la corrección numérica de la estimación principal (M3, $k = 39$ parámetros), se aplicaron dos comprobaciones automatizadas en `codigo/02_estimacion_mco.py`:
+## Verificación
 
-1. **Dos implementaciones independientes:** Se contrastó el vector de coeficientes de `statsmodels.OLS` contra la solución matricial directa $\hat{\beta} = (X'X)^{-1}X'y$ resuelta mediante `numpy.linalg.solve`. La diferencia máxima absoluta fue $2.245 \times 10^{-12}$ (por debajo de la tolerancia $10^{-10}$).
-2. **Identidad matemática del MCO:** Se comprobó la ortogonalidad de los residuos respecto a los regresores ($\max \vert{}X'e\vert{} = 5.747 \times 10^{-7}$) y que la suma de residuos es cero ($\sum e_i = -1.170 \times 10^{-9}$).
+Se combinaron **dos verificaciones independientes** sobre la especificación principal (M3, $k = 39$ parámetros), automatizadas con `assert` en `codigo/02_estimacion_mco.py`:
 
+* **Dos implementaciones independientes que coinciden:** Se contrastó el vector $\hat{\beta}$ estimado por `statsmodels.formula.api.ols` (descomposición matricial) contra la solución directa de las ecuaciones normales $\hat{\beta} = (X'X)^{-1}X'y$ mediante `numpy.linalg.solve`. La diferencia máxima absoluta entre ambos vectores fue **$2.245 \times 10^{-12}$** (tolerancia exigida: $< 10^{-10}$).
+* **Identidad matemática comprobada:** Se verificaron las condiciones de primer orden del MCO con constante sobre los residuos de M3: ortogonalidad respecto a los 39 regresores ($\max |X'e| = 5.747 \times 10^{-7}$, tolerancia $< 10^{-5}$) y suma de residuos igual a cero ($\sum_{i=1}^{N} e_i = -1.170 \times 10^{-9}$).
+
+**Conclusión de la verificación:** Las discrepancias residuales del orden de $10^{-12}$ en los coeficientes y $10^{-7}$ en $X'e$ corresponden exclusivamente al error de redondeo de punto flotante de 64 bits (IEEE 754) al comparar ecuaciones normales contra factorización matricial con $N = 82{,}855$. Con ello se confirma que la estimación principal coincide numéricamente entre implementaciones independientes y satisface las propiedades algebraicas exactas del estimador MCO.
 ---
 
 ## 6. Estructura del repositorio y reproducibilidad
