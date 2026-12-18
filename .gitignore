@@ -1,0 +1,24 @@
+# Entornos virtuales de Python
+.venv/
+venv/
+env/
+
+# Caché y compilados de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Cuadernos de Jupyter / Colab
+.ipynb_checkpoints/
+
+# Archivos de configuración local de editores
+.vscode/
+.idea/
+
+# Archivos temporales del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Archivo intermedio generado automáticamente por 01_limpieza.py
+datos/divorcios_2025_limpio.csv
