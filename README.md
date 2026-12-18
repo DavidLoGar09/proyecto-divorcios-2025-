@@ -92,7 +92,7 @@ Los cuadros y figuras se escriben en `resultados/`.
 
 ## Declaración del uso de inteligencia artificial
 
-Se utilizó un asistente de inteligencia artificial (Gemini) para: discutir la reformulación de la pregunta empírica y los límites de identificación en registros administrativos, estructurar y depurar los scripts de limpieza, estimación y visualización en Python, y apoyar en la redacción del `README.md`.
+Se utilizó un asistente de inteligencia artificial para: discutir la reformulación de la pregunta empírica y los límites de identificación en registros administrativos, estructurar y depurar los scripts de limpieza, estimación y visualización en Python.
 
 Confirmamos que toda referencia y catálogo de variables fue verificado contra la fuente real del INEGI, que ningún resultado numérico proviene de un modelo generativo (todos los números se obtienen al ejecutar el código sobre los microdatos) y que cada integrante del equipo puede explicar cada línea del código entregado.
 
