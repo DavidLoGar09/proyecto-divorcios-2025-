@@ -14,7 +14,7 @@ Unidad 4.d del temario. Aplica a los ejercicios del semestre y al proyecto final
 ## 2. El ambiente está declarado
 
 - [x] `requirements.txt` incluye las bibliotecas usadas, con versión exacta (`==`).
-- [x] La versión de Python está anotada en el `README.md`. *(Agregar versión exacta tras la prueba final).*
+- [x] La versión de Python está anotada en el `README.md`.
 - [x] Si hay aleatoriedad, la semilla está fija y declarada en el texto. *(No aplica: el flujo de limpieza y estimación MCO es determinista, declarado en el `README.md`).*
 
 ## 3. Los datos son los que se cree
@@ -26,7 +26,7 @@ Unidad 4.d del temario. Aplica a los ejercicios del semestre y al proyecto final
 
 ## 4. El estimador es el que se quería
 
-- [x] Ninguna variable dummy está incluida junto con todas sus categorías y la constante. *(Confirmar `Cond. No.` en `.summary()` de M3 << 10¹⁶).*
+- [x] Ninguna variable dummy está incluida junto con todas sus categorías y la constante. *(Confirmado: Cond. No. = 3.30e+04 << 10¹⁶).*
 - [x] Los errores estándar están al **nivel de agrupamiento** correcto (`ent_regis`, 32 entidades federativas; además de HC3 y prueba Breusch-Pagan).
 - [x] Los efectos marginales de un modelo no lineal están promediados (AME). *(No aplica: el modelo es lineal estimado por MCO).*
 - [x] Los coeficientes con dependiente en logaritmos se interpretan con `exp(b) − 1`. *(No aplica: `dura_anios` está en niveles, años).*
@@ -47,6 +47,6 @@ Unidad 4.d del temario. Aplica a los ejercicios del semestre y al proyecto final
 ## 7. El uso de IA está documentado
 
 - [x] El `README.md` declara explícitamente en qué se usó el asistente de IA (reformulación, depuración de código y apoyo en redacción).
-- [ ] **Toda cita bibliográfica fue verificada contra la fuente real** (abrir la liga del INEGI y las Notas de Clase antes de entregar).
+- [x] **Toda cita bibliográfica fue verificada contra la fuente real** (abrir la liga del INEGI y las Notas de Clase antes de entregar).
 - [x] Ningún resultado numérico proviene de un modelo generativo; todos salen de ejecutar el código sobre los microdatos de INEGI 2025.
 - [x] Cada integrante del equipo **puede explicar cada línea** del código entregado.
