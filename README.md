@@ -2,7 +2,7 @@
 
 **Econometría I — Facultad de Ciencias, UNAM · Semestre 2027-I**
 
-**Equipo:** [José David López García]
+**Equipo:** José David López García
 
 ---
 
@@ -102,9 +102,9 @@ Lista de verificación de `05_Reproducibilidad/lista_de_verificacion.md`: **reco
 
 | Integrante | Qué hizo |
 |---|---|
-| [José David López García] | Formulación de pregunta, limpieza de datos (`01_limpieza.py`) y verificación de catálogos INEGI |
-| [José David López García] | Estimación MCO (`02_estimacion_mco.py`), pruebas de robustez y verificación independiente |
-| [José David López García] | Gráficas (`03_graficas.py`), reproducibilidad (`requirements.txt`, lista de verificación) y redacción del `README.md` |
+| José David López García | Formulación de pregunta, limpieza de datos (`01_limpieza.py`) y verificación de catálogos INEGI |
+| José David López García | Estimación MCO (`02_estimacion_mco.py`), pruebas de robustez y verificación independiente |
+| José David López García | Gráficas (`03_graficas.py`), reproducibilidad (`requirements.txt`, lista de verificación) y redacción del `README.md` |
 
 ## Referencias
 
